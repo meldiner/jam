@@ -1055,13 +1055,14 @@ def _draft_2027(key, source, note, sections, form):
     }
 
 CHARTS.update({
-    'milim-yafot-meele': _draft_2027('F#m', [
+    'milim-yafot-meele': {**_draft_2027('F#m', [
         ('Shironet', 'https://mshironet.mako.co.il/artist?lang=1&prfid=1333&type=chords&wrkid=13613'),
         ('GuitarArt', 'https://www.guitarart.co.il/heb_accord/m/Milim_yafot_me_ele.pdf'),
-    ], 'Concert pitch, no capo. Sources disagree on passing chords; these follow Shironet. Full form and durations need checking.', [
+    ], 'Concert pitch, no capo. Chorus follows the band’s rehearsal correction at the marked spots. Other durations and full form still need checking.', [
         ('פתיחה / בית / מעבר', [['F#m', 'Cdim/Eb', 'D', 'F#m/C#'], ['Bm', 'F#m/A', 'G#dim', 'C#'], ['F#m']]),
-        ('פזמון', [['D', 'A', 'Bm'], ['Bm/G#', 'F#m', 'F#m/E'], ['D', 'A', 'Bm'], ['C#sus4', 'D'], ['Bm/G#', 'C#', 'F#m']]),
+        ('פזמון', [['D', 'A', 'Bm (½) → G# (½)'], ['F#m', 'F#m/E'], ['D', 'A', 'Bm'], ['C#sus4', 'D'], ['Bm', 'C#', 'F#m']]),
     ], ['פתיחה ×2', 'בית 1', 'פזמון', 'מעבר', 'בית 2', 'פזמון / אלתור', 'סיום — לבדיקה']),
+     'chartChords': ['F#m', 'Cdim/Eb', 'D', 'F#m/C#', 'Bm', 'F#m/A', 'G#dim', 'C#', 'A', 'G#', 'F#m/E', 'C#sus4']},
     'somebody-told-me': _draft_2027('Bbm', [
         ('UkuTabs', 'https://ukutabs.com/t/the-killers/somebody-told-me/'),
         ('GuitarTabsExplorer', 'https://www.guitartabsexplorer.com/killers/somebody-told-me-chords'),
