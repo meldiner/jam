@@ -14,18 +14,22 @@
     "Gm",
     "A",
     "F",
-    "C"
+    "C",
+    "Bbmaj7",
+    "A7",
+    "G"
   ],
   "sections": [
     {
       "name": "בית — מחזור עיקרי",
       "unit": "changes",
+      "reps": "חוזר",
       "lines": [
         [
           "Dm",
+          "Dm",
           "Bb",
-          "Gm",
-          "A"
+          "Gm"
         ]
       ]
     },
@@ -52,10 +56,13 @@
       "unit": "changes",
       "lines": [
         [
-          "Bb",
-          "Gm"
+          "Bbmaj7",
+          "A7",
+          "Bbmaj7",
+          "A7"
         ],
         [
+          "G",
           "C"
         ]
       ]
