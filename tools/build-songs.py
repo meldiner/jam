@@ -580,7 +580,7 @@ def build_song_json(song):
         "sections": [],
         "lyrics": None,
     }
-    for field in ("setlists", "chartStatus", "chartNote", "sources"):
+    for field in ("setlists", "chartStatus", "chartNote", "sources", "chartDir"):
         if field in song:
             out[field] = song[field]
     if song.get("show"):

@@ -329,9 +329,9 @@ function renderChartView() {
   document.body.classList.remove('slide-chart');
 
   // Multi-column layout: sections flow top-to-bottom in each column,
-  // then to the next column. Column direction follows the song's `dir`
-  // (RTL songs: columns progress right→left; LTR: left→right).
-  const dir = song.dir === 'rtl' ? 'rtl' : 'ltr';
+  // then to the next column. A chart can start next to the form sidebar
+  // without changing the song's text direction.
+  const dir = song.chartDir === 'ltr' ? 'ltr' : (song.dir === 'rtl' ? 'rtl' : 'ltr');
   area.innerHTML = `
     <div class="chart">
       <div class="sections" id="sectionsGrid" dir="${dir}"></div>
