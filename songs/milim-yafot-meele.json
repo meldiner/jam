@@ -10,17 +10,15 @@
   "dir": "rtl",
   "chords": [
     "F#m",
-    "Cdim/Eb",
+    "D#m7b5",
     "D",
-    "F#m/C#",
     "Bm",
-    "F#m/A",
-    "G#dim",
-    "C#",
     "A",
+    "G#m7b5",
+    "C#7",
     "G#",
-    "F#m/E",
-    "C#sus4"
+    "E",
+    "C#"
   ],
   "sections": [
     {
@@ -29,15 +27,15 @@
       "lines": [
         [
           "F#m",
-          "Cdim/Eb",
+          "D#m7b5",
           "D",
-          "F#m/C#"
+          "F#m"
         ],
         [
           "Bm",
-          "F#m/A",
-          "G#dim",
-          "C#"
+          "A",
+          "G#m7b5",
+          "C#7"
         ],
         [
           "F#m"
@@ -55,7 +53,7 @@
         ],
         [
           "F#m",
-          "F#m/E"
+          "E"
         ],
         [
           "D",
@@ -63,7 +61,8 @@
           "Bm"
         ],
         [
-          "C#sus4",
+          "Bm",
+          "C#7",
           "D"
         ],
         [
@@ -85,7 +84,7 @@
     }
   ],
   "chartStatus": "Draft · needs rehearsal check",
-  "chartNote": "Draft — arrows show chord changes, not bar lengths. Concert pitch, no capo. Chorus follows the band’s rehearsal correction at the marked spots. The form follows the band’s rehearsal order; other chord durations still need checking.",
+  "chartNote": "Draft — arrows show chord changes, not bar lengths. Concert pitch, no capo. Voicings follow the rehearsal reference where shown; the band’s marked chorus changes are preserved. The form follows the band’s rehearsal order; other chord durations still need checking.",
   "sources": [
     {
       "label": "Shironet",

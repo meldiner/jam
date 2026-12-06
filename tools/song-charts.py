@@ -1058,11 +1058,11 @@ CHARTS.update({
     'milim-yafot-meele': {**_draft_2027('F#m', [
         ('Shironet', 'https://mshironet.mako.co.il/artist?lang=1&prfid=1333&type=chords&wrkid=13613'),
         ('GuitarArt', 'https://www.guitarart.co.il/heb_accord/m/Milim_yafot_me_ele.pdf'),
-    ], 'Concert pitch, no capo. Chorus follows the band’s rehearsal correction at the marked spots. The form follows the band’s rehearsal order; other chord durations still need checking.', [
-        ('פתיחה / בית / מעבר', [['F#m', 'Cdim/Eb', 'D', 'F#m/C#'], ['Bm', 'F#m/A', 'G#dim', 'C#'], ['F#m']]),
-        ('פזמון', [['D', 'A', 'Bm (½) → G# (½)'], ['F#m', 'F#m/E'], ['D', 'A', 'Bm'], ['C#sus4', 'D'], ['Bm', 'C#', 'F#m']]),
+    ], 'Concert pitch, no capo. Voicings follow the rehearsal reference where shown; the band’s marked chorus changes are preserved. The form follows the band’s rehearsal order; other chord durations still need checking.', [
+        ('פתיחה / בית / מעבר', [['F#m', 'D#m7b5', 'D', 'F#m'], ['Bm', 'A', 'G#m7b5', 'C#7'], ['F#m']]),
+        ('פזמון', [['D', 'A', 'Bm (½) → G# (½)'], ['F#m', 'E'], ['D', 'A', 'Bm'], ['Bm', 'C#7', 'D'], ['Bm', 'C#', 'F#m']]),
     ], ['פתיחה', 'שירת מעבר', 'מעבר נגינה', 'בית 1', 'בית 2', 'פזמון', 'שירת מעבר', 'ברייק ובית 3', 'פזמון ×2', 'מעבר נגינה', 'מעבר נגינה עם ליווי שירה אההה', 'פזמון קהל', 'מעבר תופים 4 תיבות', 'פזמון', 'מעבר נגינה לסיום']),
-     'chartChords': ['F#m', 'Cdim/Eb', 'D', 'F#m/C#', 'Bm', 'F#m/A', 'G#dim', 'C#', 'A', 'G#', 'F#m/E', 'C#sus4']},
+     'chartChords': ['F#m', 'D#m7b5', 'D', 'Bm', 'A', 'G#m7b5', 'C#7', 'G#', 'E', 'C#']},
     'somebody-told-me': _draft_2027('Bbm', [
         ('UkuTabs', 'https://ukutabs.com/t/the-killers/somebody-told-me/'),
         ('GuitarTabsExplorer', 'https://www.guitartabsexplorer.com/killers/somebody-told-me-chords'),
