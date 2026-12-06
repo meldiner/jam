@@ -1061,7 +1061,7 @@ CHARTS.update({
     ], 'Concert pitch, no capo. Chorus follows the band’s rehearsal correction at the marked spots. The form follows the band’s rehearsal order; other chord durations still need checking.', [
         ('פתיחה / בית / מעבר', [['F#m', 'Cdim/Eb', 'D', 'F#m/C#'], ['Bm', 'F#m/A', 'G#dim', 'C#'], ['F#m']]),
         ('פזמון', [['D', 'A', 'Bm (½) → G# (½)'], ['F#m', 'F#m/E'], ['D', 'A', 'Bm'], ['C#sus4', 'D'], ['Bm', 'C#', 'F#m']]),
-    ], ['פתיחה', 'שירת מעבר', 'מעבר נגינה', 'בית 1', 'בית 2', 'פזמון', 'שירת מעבר', 'ברייק ובית 3', 'פזמון ×2', 'מעבר נגינה', 'מעבר נגינה עם ליווי שירה אההה', 'פזמון קהל', 'מעבר תופים 2 תיבות', 'פזמון', 'מעבר נגינה לסיום']),
+    ], ['פתיחה', 'שירת מעבר', 'מעבר נגינה', 'בית 1', 'בית 2', 'פזמון', 'שירת מעבר', 'ברייק ובית 3', 'פזמון ×2', 'מעבר נגינה', 'מעבר נגינה עם ליווי שירה אההה', 'פזמון קהל', 'מעבר תופים 4 תיבות', 'פזמון', 'מעבר נגינה לסיום']),
      'chartChords': ['F#m', 'Cdim/Eb', 'D', 'F#m/C#', 'Bm', 'F#m/A', 'G#dim', 'C#', 'A', 'G#', 'F#m/E', 'C#sus4']},
     'somebody-told-me': _draft_2027('Bbm', [
         ('UkuTabs', 'https://ukutabs.com/t/the-killers/somebody-told-me/'),
