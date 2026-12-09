@@ -1,0 +1,155 @@
+{
+  "title": "עוד יהיה לי",
+  "artist": "מרגלית צנעני",
+  "key": "Bb",
+  "bpm": 109,
+  "timeSig": "4/4",
+  "opening": "כניסת שירה על Bb",
+  "ending": "סיום על Bb אחרי שתי חזרות",
+  "form": "",
+  "dir": "rtl",
+  "chords": [
+    "Bb",
+    "Eb",
+    "F",
+    "Bb7",
+    "Gm"
+  ],
+  "sections": [
+    {
+      "name": "בית",
+      "unit": "changes",
+      "lines": [
+        [
+          "Eb",
+          "F",
+          "Bb"
+        ],
+        [
+          "Eb",
+          "F",
+          "Bb7"
+        ],
+        [
+          "Eb",
+          "F",
+          "Gm"
+        ],
+        [
+          "Eb",
+          "F",
+          "Bb"
+        ]
+      ]
+    },
+    {
+      "name": "פזמון",
+      "unit": "changes",
+      "lines": [
+        [
+          "Bb",
+          "Eb",
+          "F",
+          "Bb"
+        ],
+        [
+          "Bb",
+          "Eb",
+          "F",
+          "Bb"
+        ],
+        [
+          "F",
+          "Bb"
+        ],
+        [
+          "F",
+          "Bb"
+        ]
+      ]
+    },
+    {
+      "name": "מעבר א׳",
+      "unit": "changes",
+      "lines": [
+        [
+          "F",
+          "Bb",
+          "F",
+          "Bb"
+        ]
+      ]
+    },
+    {
+      "name": "מעבר ב׳",
+      "unit": "changes",
+      "reps": "שורה שנייה ×2",
+      "lines": [
+        [
+          "Bb",
+          "F",
+          "Eb"
+        ],
+        [
+          "Bb",
+          "F",
+          "Bb",
+          "Eb"
+        ]
+      ]
+    },
+    {
+      "name": "מעבר ג׳",
+      "unit": "changes",
+      "reps": "×2",
+      "lines": [
+        [
+          "Gm",
+          "Bb",
+          "Bb",
+          "Bb7"
+        ]
+      ]
+    },
+    {
+      "name": "סיום",
+      "unit": "changes",
+      "reps": "×2",
+      "lines": [
+        [
+          "Bb",
+          "Bb7",
+          "Gm",
+          "Bb"
+        ]
+      ]
+    }
+  ],
+  "setlists": [
+    {
+      "name": "2027",
+      "position": 8
+    }
+  ],
+  "chartNote": "חילופי אקורדים לפי המקור",
+  "sources": [
+    {
+      "label": "Tab4U",
+      "url": "https://www.tab4u.com/tabs/songs/3871_מרגלית_צנעני_-_עוד_יהיה_לי.html"
+    }
+  ],
+  "formSteps": [
+    "בית",
+    "פזמון ×2",
+    "בית ×2",
+    "מעבר א׳",
+    "פזמון ×2",
+    "בית ×2",
+    "מעבר ב׳",
+    "מעבר ג׳",
+    "בית ×4",
+    "מעבר ג׳",
+    "סיום"
+  ],
+  "lyrics": null
+}

@@ -1015,6 +1015,35 @@ CHARTS = {
         ],
     },
 
+    "od-yihiye-li": {
+        "chartNote": "חילופי אקורדים לפי המקור",
+        "sources": [{
+            "label": "Tab4U",
+            "url": "https://www.tab4u.com/tabs/songs/3871_מרגלית_צנעני_-_עוד_יהיה_לי.html",
+        }],
+        "chartChords": ["Bb", "Eb", "F", "Bb7", "Gm"],
+        "chartSections": [
+            {"name": "בית", "unit": "changes",
+             "lines": [["Eb", "F", "Bb"], ["Eb", "F", "Bb7"],
+                       ["Eb", "F", "Gm"], ["Eb", "F", "Bb"]]},
+            {"name": "פזמון", "unit": "changes",
+             "lines": [["Bb", "Eb", "F", "Bb"], ["Bb", "Eb", "F", "Bb"],
+                       ["F", "Bb"], ["F", "Bb"]]},
+            {"name": "מעבר א׳", "unit": "changes",
+             "lines": [["F", "Bb", "F", "Bb"]]},
+            {"name": "מעבר ב׳", "unit": "changes", "reps": "שורה שנייה ×2",
+             "lines": [["Bb", "F", "Eb"], ["Bb", "F", "Bb", "Eb"]]},
+            {"name": "מעבר ג׳", "unit": "changes", "reps": "×2",
+             "lines": [["Gm", "Bb", "Bb", "Bb7"]]},
+            {"name": "סיום", "unit": "changes", "reps": "×2",
+             "lines": [["Bb", "Bb7", "Gm", "Bb"]]},
+        ],
+        "formSteps": [
+            "בית", "פזמון ×2", "בית ×2", "מעבר א׳", "פזמון ×2",
+            "בית ×2", "מעבר ב׳", "מעבר ג׳", "בית ×4", "מעבר ג׳", "סיום",
+        ],
+    },
+
     "these-boots": {
         # Nancy Sinatra. Rehearsal simplification: guitar chart uses the
         # band arrangement instead of the original descending bass walk.

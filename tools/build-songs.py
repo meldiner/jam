@@ -330,6 +330,10 @@ SONGS = [
     {"slug": "ten-li-ktzat-mimcha", "title": "תן לי קצת ממך", "artist": "יזהר אשדות וקורין אלאל", "dir": "rtl", "slides": [], "skipParse": True, "setlists": [{"name": "2027", "position": 3}]},
     {"slug": "yesh-li-chor-balev", "title": "יש לי חור בלב בצורה שלך", "artist": "ג׳ירפות", "dir": "rtl", "slides": [], "skipParse": True, "setlists": [{"name": "2027", "position": 5}]},
     {"slug": "proud-mary", "title": "Proud Mary", "artist": "Ike & Tina Turner", "slides": [], "skipParse": True, "setlists": [{"name": "2027", "position": 6}]},
+    {"slug": "od-yihiye-li", "title": "עוד יהיה לי", "artist": "מרגלית צנעני",
+     "slides": [], "skipParse": True, "dir": "rtl", "setlists": [{"name": "2027", "position": 8}],
+     "key": "Bb", "bpm": 109, "timeSig": "4/4",
+     "opening": "כניסת שירה על Bb", "ending": "סיום על Bb אחרי שתי חזרות"},
     # ---- New songs not in the pptx (added for the show) ----
     # tzar-li-charlie and valerie are defined further below (user-edited entries).
     {"slug": "one-way-or-another", "title": "One Way Or Another", "artist": "Blondie",

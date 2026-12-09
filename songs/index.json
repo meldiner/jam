@@ -279,6 +279,20 @@
       "chartStatus": "Draft · needs rehearsal check"
     },
     {
+      "slug": "od-yihiye-li",
+      "title": "עוד יהיה לי",
+      "artist": "מרגלית צנעני",
+      "key": "Bb",
+      "bpm": 109,
+      "timeSig": "4/4",
+      "setlists": [
+        {
+          "name": "2027",
+          "position": 8
+        }
+      ]
+    },
+    {
       "slug": "one-way-or-another",
       "title": "One Way Or Another",
       "artist": "Blondie",
