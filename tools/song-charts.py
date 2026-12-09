@@ -1130,9 +1130,9 @@ CHARTS.update({
         ('Shironet — chord sheet', 'https://mshironet.mako.co.il/artist?lang=1&prfid=338&type=chords&wrkid=288'),
         ('Unichord — chord sheet', 'https://unichord.co.il/shirim/אל-תתפשטי-לי-החברים-של-נטאשה/'),
     ], 'Dm source version. Compact section cycles, without lyrics. Repetitions, intro and live ending need a band check.', [
-        ('בית — מחזור עיקרי', [['Dm', 'Bb', 'Gm', 'A']]),
+        ('בית — מחזור עיקרי', [['Dm', 'Dm', 'Bb', 'Gm']]),
         ('בית — המשך', [['F', 'Bb', 'Gm', 'Dm'], ['Bb', 'F', 'Gm', 'A']]),
-        ('פזמון — מחזור / סגירה', [['Bb', 'Gm'], ['C']]),
+        ('פזמון — מחזור / סגירה', [['Bbmaj7', 'A7', 'Bbmaj7', 'A7'], ['Bbmaj7', 'G', 'C']]),
     ], ['פתיחה — לתאם', 'בית', 'פזמון', 'בית / פזמון — חזרות', 'סיום — לתאם']),
     'dont-stop-me-now': _draft_2027('F', [
         ('UkuTabs — chord sheet', 'https://ukutabs.com/q/queen/dont-stop-me-now/'),
@@ -1144,5 +1144,9 @@ CHARTS.update({
         ('Refrain / turnaround', [['Gm', 'Dm', 'C', 'Gm7'], ['C7', 'Eb']]),
     ], ['Intro — source link', 'Verse', 'Pre-chorus', 'Chorus', 'Break / solo — verify', 'Final chorus / outro']),
 })
+# Keep the band’s repeated verse loop and the full chorus in rebuilds.
+CHARTS['al-titpashti-li']['chartSections'][0]['reps'] = 'חוזר'
+CHARTS['al-titpashti-li']['chartChords'] = ['Dm', 'Bb', 'Gm', 'A', 'F', 'C', 'Bbmaj7', 'A7', 'G']
+
 # Gm9 is shown in the section text; the diagram row uses a familiar Gm shape.
 CHARTS['mehapes-tshuva']['chartChords'] = ['Cm', 'Ab', 'Fm', 'Gm', 'Fm7', 'Bb']
